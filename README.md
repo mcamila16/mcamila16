@@ -11,7 +11,6 @@ Hello! I'm Camila Carrillo, a Systems and Computer Engineer, with interest in da
 ![](https://github-readme-stats.shion.dev/api?username=mcamila16&theme=rose_pine&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=mcamila16&theme=rose_pine&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=mcamila16&theme=rose_pine&hide_border=false&include_all_commits=false&count_private=false&layout=compact)<br/>
-<img src="https://github-readme-activity-graph.vercel.app/graphusername=mcamila16&bg_color=212121&color=ffffff&line=404db0&point=ffcd42&area=true&hide_border=true"/>
 
 ## ✍️ Development Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
