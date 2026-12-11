@@ -1,4 +1,4 @@
-# 👩🏻‍💻  Acerca de mí:
+# 👩🏻‍💻 Acerca de mí:
 Ingeniera de Sistemas y Computación, con interés en la ciencia y análisis de datos, inteligencia artificial y desarrollo de software. Me enfoco en transformar datos en información útil, desarrollar soluciones tecnológicas y crear proyectos que respondan a necesidades reales. Me interesa el aprendizaje continuo, la exploración de nuevas tecnologías y la aplicación de conocimientos en proyectos que aporten valor e impulsen la innovación.
 
 ## 🌐 Redes de Contacto:
