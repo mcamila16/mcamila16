@@ -1,8 +1,8 @@
-# 💫 Acerca de mí:
+# 👩🏻‍💻 Acerca de mí:
 Ingeniera de Sistemas y Computación, con interés en la ciencia y análisis de datos, inteligencia artificial y desarrollo de software. Me enfoco en transformar datos en información útil, desarrollar soluciones tecnológicas y crear proyectos que respondan a necesidades reales. Me interesa el aprendizaje continuo, la exploración de nuevas tecnologías y la aplicación de conocimientos en proyectos que aporten valor e impulsen la innovación.
 
 
-## 🌐 Contacto:
+## 🌐 Redes de Contacto:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/camila-carrillo-4803371b2) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mariacamilacarrillon@gmail.com) 
 
 # 💻 Herramientas y Tecnologias:
