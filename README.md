@@ -1,4 +1,4 @@
-# 👩🏻‍💻 Acerca de mí:
+# 👩🏻‍💻  Acerca de mí:
 Ingeniera de Sistemas y Computación, con interés en la ciencia y análisis de datos, inteligencia artificial y desarrollo de software. Me enfoco en transformar datos en información útil, desarrollar soluciones tecnológicas y crear proyectos que respondan a necesidades reales. Me interesa el aprendizaje continuo, la exploración de nuevas tecnologías y la aplicación de conocimientos en proyectos que aporten valor e impulsen la innovación.
 
 ## 🌐 Redes de Contacto:
@@ -12,7 +12,7 @@ Ingeniera de Sistemas y Computación, con interés en la ciencia y análisis de 
 ![](https://streak-stats.demolab.com/?user=mcamila16&theme=rose_pine&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=mcamila16&theme=rose_pine&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-### ✍️ Cita de desarrollo
+## ✍️ Cita de desarrollo
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
